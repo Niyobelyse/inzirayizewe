@@ -10,7 +10,7 @@ export default function Header() {
             <nav className="flex justify-between items-center">
             
                 <div className="px-4">
-                    <img src="images/mylogo.png" className="h-28 w-28" alt="Logo" />
+                    <img src="images/logo.png" className="h-28 w-28" alt="Logo" />
                 </div>
 
          

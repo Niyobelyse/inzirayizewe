@@ -1,65 +1,24 @@
-# HerTechWings Frontend
+# INZIRA YIZEWE 
 
-## **Project Overview**
+## Project Overview
 
-This repository contains the frontend of **HerTechWings**, a web application designed to empower young women from disadvantaged communities in Rwanda through technology. The frontend is built using React.js and provides an interactive user experience for accessing digital literacy resources, Assignments, and Courses
+This repository contains the frontend of **INZIRA YIZEWE**, a digital and community-based support system designed to address adolescent pregnancy and its impact on education, mental health, and economic opportunity in Rwanda.
 
-## **Technologies Used**
+The platform supports adolescent mothers through:
+- Mental health and emotional support
+- School reintegration guidance
+- Peer mentorship and community support
+- Skills development and income generation opportunities
 
-- **Framework:** React.js
-- **Styling:** Tailwind CSS
-- **API Communication:** Axios
-- **Routing:** React Router
+Built using React.js, the platform provides an accessible and user-friendly experience for adolescent mothers and stakeholders.
 
-## **Installation & Setup**
+---
 
-### **1. Clone the Repository**
+## Technologies Used
 
-```sh
-git clone https://github.com/Niyobelyse/Hertechwings.git
-cd Hertechwings
-```
+- Framework: React.js
+- Styling: Tailwind CSS
+- API Communication: Axios
+- Routing: React Router
 
-### **2. Install Dependencies**
-
-```sh
-npm install
-```
-
-### **4. Run the Development Server**
-
-```sh
-npm  run dev
-```
-
-The application will be available at:
-
-```sh
-http://localhost:5173
-```
-
-## **Project Structure**
-
-```
-/hertechwings
-│── /src
-│   │── /assets
-│   │── /components   
-│   │── /pages   
-│   
-│ 
-│
-│── .gitignore
-│── package.json
-│── README.md
-```
-
-
-Deployment We used Vercel:
-
-```sh
-vercel
-```
-
-
-
+---

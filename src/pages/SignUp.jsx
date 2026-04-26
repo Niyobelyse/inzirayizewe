@@ -174,7 +174,7 @@ export default function SignUpPage() {
           <div className="absolute top-1/3 left-1/4 w-4 h-4 bg-white opacity-20 rounded-full"></div>
 
           <div className="relative z-10 text-center">
-            <h2 className="text-white text-4xl font-bold mb-8 max-w-md">Join HerTechWings</h2>
+            <h2 className="text-white text-4xl font-bold mb-8 max-w-md">Join INZIRA YIZEWE</h2>
           </div>
         </div>
       </div>
